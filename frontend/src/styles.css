@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --board-bg: #f1f5f9;
+  --board-dot: rgba(148, 163, 184, 0.2);
+  --board-line: rgba(51, 65, 85, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Manrope', sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+.dark body {
+  background: #020617;
+  color: #e2e8f0;
+}
+
+.dark {
+  color-scheme: dark;
+  --board-bg: #0f172a;
+  --board-dot: rgba(51, 65, 85, 0.45);
+  --board-line: rgba(100, 116, 139, 0.18);
+}
+
+button {
+  font-family: inherit;
+}

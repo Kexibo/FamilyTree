@@ -1,0 +1,12 @@
+-r requirements.txt
+pytest==8.3.4
+pytest-asyncio==0.25.3
+httpx==0.28.1
+testcontainers[postgres]==4.9.2
+coverage==7.6.10
+ruff==0.9.3
+black==24.10.0
+mypy==1.14.1
+types-python-jose==3.3.4.20240106
+types-passlib==1.7.7.20241221
+types-boto3==1.0.2
